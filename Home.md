@@ -32,51 +32,51 @@ owners.
 
 Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
 
-mysql> show databases;
-+--------------------+
-| Database           |
-+--------------------+
-| information_schema |
-| squaddb            |
-+--------------------+
-2 rows in set (0.00 sec)
-
-mysql> use squaddb;
-Reading table information for completion of table and column names
-You can turn off this feature to get a quicker startup with -A
-
-Database changed
-mysql> show tables;
-+-------------------+
-| Tables_in_squaddb |
-+-------------------+
-| users             |
-+-------------------+
-1 row in set (0.01 sec)
-
-mysql> describe users;
-+------------+-------------+------+-----+---------+-------+
-| Field      | Type        | Null | Key | Default | Extra |
-+------------+-------------+------+-----+---------+-------+
-| username   | varchar(20) | YES  |     | NULL    |       |
-| password   | varchar(20) | YES  |     | NULL    |       |
-| email      | varchar(40) | YES  |     | NULL    |       |
-| wins       | int(11)     | YES  |     | NULL    |       |
-| totalgames | int(11)     | YES  |     | NULL    |       |
-| ranking    | int(11)     | YES  |     | NULL    |       |
-| online     | tinyint(1)  | YES  |     | NULL    |       |
-+------------+-------------+------+-----+---------+-------+
-7 rows in set (0.00 sec)
-
-mysql> select * from users;
-+----------+----------+----------------+------+------------+---------+--------+
-| username | password | email          | wins | totalgames | ranking | online |
-+----------+----------+----------------+------+------------+---------+--------+
-| test     | 1234     | test@email.com |    0 |          0 |       0 |      0 |
-+----------+----------+----------------+------+------------+---------+--------+
-1 row in set (0.00 sec)
-
-mysql> 
+    mysql> show databases;
+    +--------------------+
+    | Database           |
+    +--------------------+
+    | information_schema |
+    | squaddb            |
+    +--------------------+
+    2 rows in set (0.00 sec)
+    
+    mysql> use squaddb;
+    Reading table information for completion of table and column names
+    You can turn off this feature to get a quicker startup with -A
+    
+    Database changed
+    mysql> show tables;
+    +-------------------+
+    | Tables_in_squaddb |
+    +-------------------+
+    | users             |
+    +-------------------+
+    1 row in set (0.01 sec)
+    
+    mysql> describe users;
+    +------------+-------------+------+-----+---------+-------+
+    | Field      | Type        | Null | Key | Default | Extra |
+    +------------+-------------+------+-----+---------+-------+
+    | username   | varchar(20) | YES  |     | NULL    |       |
+    | password   | varchar(20) | YES  |     | NULL    |       |
+    | email      | varchar(40) | YES  |     | NULL    |       |
+    | wins       | int(11)     | YES  |     | NULL    |       |
+    | totalgames | int(11)     | YES  |     | NULL    |       |
+    | ranking    | int(11)     | YES  |     | NULL    |       |
+    | online     | tinyint(1)  | YES  |     | NULL    |       |
+    +------------+-------------+------+-----+---------+-------+
+    7 rows in set (0.00 sec)
+    
+    mysql> select * from users;
+    +----------+----------+----------------+------+------------+---------+--------+
+    | username | password | email          | wins | totalgames | ranking | online |
+    +----------+----------+----------------+------+------------+---------+--------+
+    | test     | 1234     | test@email.com |    0 |          0 |       0 |      0 |
+    +----------+----------+----------------+------+------------+---------+--------+
+    1 row in set (0.00 sec)
+    
+    mysql> 
 
 
 
